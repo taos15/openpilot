@@ -1,0 +1,18 @@
+{
+  "dependencies": [
+    {
+      "dependency": "opendbc_repo",
+      "patch_sha256": "2f17d12633314a3c807bd40ebc1f4db0a92585634f6c20f7e0334828b8a08db4",
+      "pin": "66b4002800e30b0ca28f91f73e7dd872da147c76",
+      "state": "exact-patch-post-state-verified"
+    },
+    {
+      "dependency": "panda",
+      "patch_sha256": "c269173933eae6d2ab2b7d4c0907351e03d4954d466b89491db9fe365d4e3ff4",
+      "pin": "2ac5253ddb7f7533b7f082796cb7016ef71fdd1e",
+      "state": "exact-patch-post-state-verified"
+    }
+  ],
+  "materialized_copy_verified": true,
+  "schema_version": 1
+}
